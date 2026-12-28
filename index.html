@@ -1,2 +1,38 @@
 <!doctype html>
-<!-- Static tornaboda invitation -->
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123d70">
+<title>Tornaboda | Melissa & Omar</title>
+<style>
+:root{--blue:#17477c;--blue2:#0d315a;--gold:#b58b45;--cream:#fbf8ef}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#fdfcf8,#e9e2d3);font-family:Georgia,'Times New Roman',serif;color:var(--blue);display:grid;place-items:center;padding:22px}
+main{width:min(100%,520px);text-align:center}.tile-wrap{perspective:1200px;min-height:620px;display:grid;place-items:center}
+.tile{position:relative;width:min(100%,430px);min-height:590px;border:8px solid #fff;border-radius:10px;background:var(--cream);box-shadow:0 18px 55px #152b4930;overflow:hidden}
+.tile:before,.tile:after{content:"";position:absolute;inset:12px;border:2px solid var(--blue);pointer-events:none}.tile:after{inset:20px;border:1px solid var(--gold)}
+.pattern{position:absolute;inset:0;opacity:.16;background-image:radial-gradient(circle at 25% 25%,transparent 0 14px,var(--blue) 15px 17px,transparent 18px),radial-gradient(circle at 75% 75%,transparent 0 14px,var(--blue) 15px 17px,transparent 18px),linear-gradient(45deg,transparent 47%,var(--blue) 48% 49%,transparent 50%),linear-gradient(-45deg,transparent 47%,var(--blue) 48% 49%,transparent 50%);background-size:72px 72px}
+.corner{position:absolute;width:105px;height:105px;border:3px double var(--blue);border-radius:50%;opacity:.85}.c1{top:25px;left:25px}.c2{top:25px;right:25px}.c3{bottom:25px;left:25px}.c4{bottom:25px;right:25px}
+.cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:55px 38px;background:var(--cream);z-index:2;transition:transform 1.15s cubic-bezier(.2,.7,.2,1),opacity .7s}
+.cover h1{font-size:clamp(30px,8vw,43px);line-height:1.1;margin:0}.ornament{font-size:42px;color:var(--gold)}.cover p{letter-spacing:3px;text-transform:uppercase;font-size:12px}
+.open-btn,.action-btn{border:1px solid var(--gold);background:var(--blue);color:white;padding:13px 23px;border-radius:30px;font:inherit;cursor:pointer;text-decoration:none}
+.invite{position:relative;z-index:1;padding:76px 38px 50px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:590px}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;margin:0 0 15px}h2{font-size:clamp(34px,9vw,48px);line-height:1.05;margin:0;color:var(--blue2)}
+.names{font-size:clamp(25px,7vw,34px);font-style:italic;margin:14px 0 20px}.copy{max-width:300px;line-height:1.6;font-size:16px;margin:0 auto 23px}
+.rule{width:75%;height:1px;background:var(--gold);margin:8px auto 20px}.details{line-height:1.9;font-size:16px}.date{font-size:21px;letter-spacing:2px;font-weight:bold}.place{font-size:18px;font-weight:bold;margin-top:4px}.end{margin-top:22px;font-style:italic}
+.tile.open .cover{transform:translateY(-102%);opacity:0;pointer-events:none}
+.actions{display:flex;flex-direction:column;gap:10px;width:min(100%,430px);margin:18px auto 0}
+.rsvp{background:#fffdf8;border:1px solid #d7c49d;border-radius:12px;padding:18px;margin-top:4px;text-align:left}.rsvp h3{text-align:center;margin:0 0 12px;font-size:21px}
+.rsvp label{display:block;font:13px Arial,sans-serif;margin:10px 0 5px}.rsvp input{width:100%;padding:12px;border:1px solid #c9c2b3;border-radius:8px;font:16px Arial,sans-serif}.rsvp button{width:100%;margin-top:14px}
+.status{font:13px Arial,sans-serif;text-align:center;line-height:1.5}.note{font:12px Arial,sans-serif;color:#52677f;margin-top:10px}
+@media(max-width:420px){.tile-wrap{min-height:590px}.tile{min-height:560px}.invite{min-height:560px;padding:65px 30px 40px}.corner{width:80px;height:80px}}
+</style></head><body><main><div class="tile-wrap"><section class="tile" id="tile" aria-label="Invitación de tornaboda">
+<div class="pattern"></div><div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+<div class="invite"><p class="kicker">¡La fiesta continúa!</p><h2>Tornaboda</h2><p class="names">Melissa &amp; Omar</p><p class="copy">Nos encantará seguir celebrando contigo este nuevo capítulo de nuestra historia.</p><div class="rule"></div><div class="details"><div class="date">20 · 02 · 2027</div><div>1:00 p. m.</div><div class="place">Salón Los Alcatraces</div></div><div class="rule"></div><p class="end">¡Te esperamos!</p></div>
+<div class="cover"><div class="ornament">✿</div><p>Melissa &amp; Omar</p><h1>La celebración<br>continúa</h1><div class="ornament">❧</div><button class="open-btn" id="openBtn">Abrir invitación</button><p>20 · 02 · 2027</p></div></section></div>
+<div class="actions"><a class="action-btn" href="https://maps.app.goo.gl/WkF6yVg7TbAouBPx8" target="_blank" rel="noopener">⌖ Cómo llegar</a>
+<section class="rsvp"><h3>Confirmar asistencia</h3><form id="rsvpForm"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="given-name" required maxlength="80"><label for="apellidos">Apellidos</label><input id="apellidos" name="apellidos" autocomplete="family-name" required maxlength="100"><button class="action-btn" type="submit">Confirmar asistencia</button></form><p class="status" id="rsvpStatus" aria-live="polite">Completa tus datos; al continuar se abrirá WhatsApp para enviar tu confirmación.</p></section></div>
+<p class="note">La confirmación se envía desde WhatsApp; recuerda tocar “Enviar” para hacerla llegar.</p></main>
+<script>
+const tile=document.getElementById('tile');const WHATSAPP_NUMBER='529611513599';
+document.getElementById('openBtn').addEventListener('click',()=>tile.classList.add('open'));
+document.getElementById('rsvpForm').addEventListener('submit',(e)=>{e.preventDefault();const form=e.currentTarget,status=document.getElementById('rsvpStatus');const nombre=form.nombre.value.trim(),apellidos=form.apellidos.value.trim();if(!nombre||!apellidos)return;const mensaje=`¡Hola! Confirmo mi asistencia a la tornaboda de Melissa & Omar.\nNombre: ${nombre}\nApellidos: ${apellidos}`;const url=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`;status.textContent='Se abrirá WhatsApp con tu confirmación. Recuerda tocar “Enviar” para hacerla llegar.';window.open(url,'_blank','noopener,noreferrer');});
+</script></body></html>
