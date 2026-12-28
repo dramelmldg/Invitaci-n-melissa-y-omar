@@ -10,7 +10,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:radial-gradient(#9d704c .7px,transparent .7px);background-size:12px 12px;z-index:-1}
 .hero{min-height:100svh;position:relative;display:grid;place-items:center;padding:28px 18px;overflow:hidden;background:#392b25}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,15,.18),rgba(24,17,15,.7)),url('assets/beso.jpg') center 42%/cover;transform:scale(1.02)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,17,15,.18),rgba(24,17,15,.7)),url('beso.jpg') center 42%/cover;transform:scale(1.02)}
 .hero:after{content:"";position:absolute;inset:12px;border:1px solid rgba(239,204,145,.85);pointer-events:none}
 .hero-inner{position:relative;text-align:center;color:#fff8ee;max-width:680px;padding:40px 18px}
 .kicker{font:11px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#f1d6aa}
@@ -65,7 +65,7 @@ footer{text-align:center;padding:25px;color:#8a725e;font-size:13px}
   <p>Después de comenzar esta nueva historia juntos, queremos compartir una tarde llena de cariño, música y alegría. Nos encantará que formes parte de este momento tan especial.</p>
  </section>
  <figure class="photo-feature">
-  <img src="assets/pareja-portada.jpg" alt="Melissa y Omar juntos">
+  <img src="pareja-portada.jpg" alt="Melissa y Omar juntos">
   <figcaption>Un día, una historia y muchos momentos por celebrar.</figcaption>
  </figure>
  <section class="details" aria-label="Detalles del evento">
@@ -75,16 +75,16 @@ footer{text-align:center;padding:25px;color:#8a725e;font-size:13px}
  </section>
  <section class="gallery-title"><div class="eyebrow">Nuestros recuerdos</div><h2>Un poquito de nosotros</h2></section>
  <section class="gallery">
-  <img src="assets/pareja-retrato.jpg" alt="Retrato de Melissa y Omar" loading="lazy">
-  <img src="assets/anillo.jpg" alt="Melissa y Omar compartiendo un momento" loading="lazy">
-  <img src="assets/miradas.jpg" alt="Melissa y Omar mirándose" loading="lazy">
-  <img src="assets/galeria-1.jpg" alt="Un recuerdo de la pareja" loading="lazy">
-  <img src="assets/galeria-2.jpg" alt="Melissa y Omar juntos" loading="lazy">
-  <img src="assets/galeria-3.jpg" alt="Un momento especial de la pareja" loading="lazy">
+  <img src="pareja-retrato.jpg" alt="Retrato de Melissa y Omar" loading="lazy">
+  <img src="anillo.jpg" alt="Melissa y Omar compartiendo un momento" loading="lazy">
+  <img src="miradas.jpg" alt="Melissa y Omar mirándose" loading="lazy">
+  <img src="galeria-1.jpg" alt="Un recuerdo de la pareja" loading="lazy">
+  <img src="galeria-2.jpg" alt="Melissa y Omar juntos" loading="lazy">
+  <img src="galeria-3.jpg" alt="Un momento especial de la pareja" loading="lazy">
  </section>
  <p class="note">“El amor se celebra mejor cuando se comparte.”</p>
  <audio id="musica" controls loop preload="metadata">
-  <source src="assets/musica.m4a" type="audio/mp4">
+  <source src="musica.m4a" type="audio/mp4">
   Tu navegador no puede reproducir este audio.
  </audio>
  <div class="actions">
@@ -109,7 +109,7 @@ document.getElementById('rsvpForm').addEventListener('submit',function(e){
  const nombre=document.getElementById('nombre').value.trim();
  const apellidos=document.getElementById('apellidos').value.trim();
  if(!nombre||!apellidos)return;
- const msg=`Hola, confirmo mi asistencia a la tornaboda de Melissa y Omar.\\nNombre: ${nombre} ${apellidos}`;
+ const msg=\`Hola, confirmo mi asistencia a la tornaboda de Melissa y Omar.\\nNombre: \${nombre} \${apellidos}\`;
  document.getElementById('status').textContent='Se abrirá WhatsApp para que envíes tu confirmación.';
  window.open('https://wa.me/529611513599?text='+encodeURIComponent(msg),'_blank','noopener');
 });
